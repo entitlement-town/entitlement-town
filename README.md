@@ -87,6 +87,10 @@
 
 [@catbaret](https://github.com/catbaret) is ponytown’s entitled $$\color{#E698C3}\text{Armand}$$
 
+[@god of stories](https://github.com/god-of-stories) is ponytown’s entitled $$\color{#4EA039}\text{Loki Laufeyson}$$
+
+[@0rmnff](https://github.com/0rmnff) is ponytown’s entitled $$\color{#A93739}\text{Natasha Romanoff}$$
+
 <br> <br>
 <br>
 
